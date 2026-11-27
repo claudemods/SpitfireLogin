@@ -1,0 +1,12 @@
+pkgname=spitfire-sddm-theme
+pkgver=1.0
+pkgrel=1
+pkgdesc="SpitFire login theme for SDDM, updated for Plasma 6.8"
+arch=(any)
+license=(LGPL-2.0-or-later GPL-2.0-or-later)
+depends=(sddm plasma-workspace plasma-desktop qt6-virtualkeyboard qt6-5compat)
+options=(!strip !debug)
+package() {
+	install -d "$pkgdir/usr/share/sddm/themes"
+	cp -r --no-preserve=ownership "$startdir/SpitFireLogin" "$pkgdir/usr/share/sddm/themes/"
+}

@@ -1,0 +1,12 @@
+pkgname=spitfire-plasma-login
+pkgver=1.0
+pkgrel=1
+pkgdesc="SpitFire background for Plasma Login Manager"
+arch=(any)
+license=(custom)
+depends=(plasma-login-manager)
+options=(!strip !debug)
+package() {
+	install -Dm644 "$startdir/background.png" "$pkgdir/usr/share/spitfire-plasma-login/background.png"
+	install -Dm644 "$startdir/10-spitfire.conf" "$pkgdir/etc/plasmalogin.conf.d/10-spitfire.conf"
+}
