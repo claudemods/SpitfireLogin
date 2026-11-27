@@ -35,7 +35,7 @@ Package builds; not yet checked on screen.
 
 ## Credits and licences
 
-- Original "SpitFireLogin" theme and background (c) 2025 claudemods, CC-BY-SA,
+- Original "SpitFireLogin" theme and background (c) 2022-2026 claudemods, CC-BY-SA,
   https://github.com/claudemods/CCM
 - `VirtualKeyboard.qml` and `QtVirtualKeyboard.qml` come from KDE Breeze; their
   licence is stated in each file. Other KDE-derived files keep their headers.
